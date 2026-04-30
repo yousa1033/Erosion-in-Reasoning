@@ -63,5 +63,3 @@ All remaining scripts are for validating the theoretical conclusions presented i
   - LLM API keys and model parameters (for generation scripts)
 
 ---
-
-If you want,我可以帮你把上面的文件说明**按顺序整理成一个极简版使用流程**，方便用户照着一步步跑代码。需要吗？
